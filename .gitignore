@@ -1,0 +1,38 @@
+# Secrets
+.env
+.env.*
+!.env.example
+auth.json
+
+# Dependencies (reinstall with composer/npm/pip)
+vendor/
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Build / cache / logs
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+*.log
+.phpunit.result.cache
+test-results/
+
+# Editor / OS
+.idea/
+.vscode/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+
+# Private runtime data (database, sessions, CVs, uploads, setup key)
+storage/*.sqlite
+storage/sessions/
+storage/resumes/
+storage/setup-key.txt
+public_html/uploads/*
+!public_html/uploads/.gitkeep
